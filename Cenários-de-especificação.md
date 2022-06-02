@@ -3,7 +3,7 @@ Dado que selecionei apenas um arquivo
 Ao clicar no menu de opções  
 Então devem aparecer as opções de "Renomear", "Deletar", "Mover" e "Copiar"  
 
-### Selecionar apenas um arquivo  
+### Selecionar mais de um arquivo
 Dado que selecionei mais de um arquivo  
 Ao clicar no menu de opções  
 Então devem aparecer as opções de "Deletar", "Mover" e "Copiar"  
